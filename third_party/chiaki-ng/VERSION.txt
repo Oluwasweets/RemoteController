@@ -1,0 +1,4 @@
+chiaki-ng commit: 43728af2e639fecb8a7af1cd68c29820a40de973
+
+Local changes:
+- lib/src/common.c: aia (curl TLS helper for PSN internet play) wrapped in #ifndef PSREMOTE_NO_AIA
