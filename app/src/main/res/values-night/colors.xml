@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ctl_icon">#E8ECF4</color>
+    <color name="widget_bg">#151922</color>
+    <color name="widget_key">#252B37</color>
+    <color name="widget_ok">#3B82F6</color>
+    <color name="widget_text">#E8ECF4</color>
+    <color name="widget_muted">#8A93A6</color>
+    <color name="widget_ripple">#33FFFFFF</color>
+</resources>

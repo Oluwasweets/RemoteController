@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Buttons shown inside the "connected" notification (also on the lock screen). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:orientation="horizontal">
+        <ImageButton
+            android:id="@+id/n_back"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="3dp"
+            android:background="@drawable/notif_key"
+            android:scaleType="center"
+            android:src="@drawable/ic_ctl_back"
+            android:contentDescription="Back" />
+        <ImageButton
+            android:id="@+id/n_rewind"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="3dp"
+            android:background="@drawable/notif_key"
+            android:scaleType="center"
+            android:src="@drawable/ic_ctl_rewind"
+            android:contentDescription="Rewind" />
+        <ImageButton
+            android:id="@+id/n_play"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="3dp"
+            android:background="@drawable/notif_key"
+            android:scaleType="center"
+            android:src="@drawable/ic_ctl_play_pause"
+            android:contentDescription="Play or pause" />
+        <ImageButton
+            android:id="@+id/n_forward"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="3dp"
+            android:background="@drawable/notif_key"
+            android:scaleType="center"
+            android:src="@drawable/ic_ctl_forward"
+            android:contentDescription="Fast forward" />
+        <ImageButton
+            android:id="@+id/n_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="3dp"
+            android:background="@drawable/notif_key"
+            android:scaleType="center"
+            android:src="@drawable/ic_ctl_home"
+            android:contentDescription="Home" />
+</LinearLayout>
