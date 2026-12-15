@@ -65,5 +65,7 @@ Without those generated files the app still builds, but it can only find and wak
 
 ## Licence
 
+Copyright (C) 2026 Oluwasweets. This app is free software, licensed under the GNU Affero General Public License v3.0 only, with an additional permission to link with OpenSSL (the same terms as chiaki-ng). See [`LICENSE`](LICENSE).
+
 This app includes chiaki-ng (AGPL-3.0 with an OpenSSL exception; see `third_party/chiaki-ng/COPYING`), nanopb (zlib), and Jerasure and gf-complete (BSD).
 Because of the AGPL, anyone you give the APK to is entitled to this source code, so share the project folder along with it.
